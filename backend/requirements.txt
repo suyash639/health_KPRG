@@ -1,0 +1,6 @@
+firebase-admin
+scikit-learn
+joblib
+numpy
+plyer
+playsound

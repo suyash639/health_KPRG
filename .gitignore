@@ -1,0 +1,22 @@
+# Secrets
+config/firebase_key.json
+.env
+
+# ML artifacts
+backend/ml/models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
